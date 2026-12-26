@@ -2,281 +2,101 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<title>Contact — Enquire About Raw Materials | Tradesoil International</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Contact | Submit an RFQ | Tradesoil International</title>
 <meta name="description" content="Contact Tradesoil International to enquire about FAME, POME, UCO, Dimer Acid, Crude Glycerin, Co-processed Oil, Mixed Fatty Acid and other raw materials. We respond within 24 hours."/>
-<meta name="keywords" content="contact Tradesoil, raw material enquiry, oleochemical enquiry, biodiesel feedstock enquiry, submit RFQ, raw material RFQ, trade consulting contact Sri Lanka"/>
 <meta name="author" content="Tradesoil International"/>
 <meta name="robots" content="index, follow"/>
-<meta property="og:title" content="Contact Tradesoil International"/>
-<meta property="og:description" content="Submit an enquiry for raw materials, biodiesel feedstocks or oleochemicals. We respond within 24 hours."/>
-<meta property="og:url" content="https://www.tradesoil.com/contact.html"/>
+<meta property="og:title" content="Contact | Submit an RFQ | Tradesoil International"/>
+<meta property="og:description" content="Contact Tradesoil International to enquire about FAME, POME, UCO, Dimer Acid, Crude Glycerin, Co-processed Oil, Mixed Fatty Acid and other raw materials. We respond within 24 hours."/>
+<meta property="og:url" content="https://www.tradesoil.com/contact"/>
 <meta property="og:image" content="https://www.tradesoil.com/thumbnail.png"/>
 <meta property="og:type" content="website"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="Contact Tradesoil International"/>
-<meta name="twitter:description" content="Submit an enquiry for raw materials, biodiesel feedstocks or oleochemicals. We respond within 24 hours."/>
+<meta name="twitter:title" content="Contact | Submit an RFQ | Tradesoil International"/>
+<meta name="twitter:description" content="Contact Tradesoil International to enquire about FAME, POME, UCO, Dimer Acid, Crude Glycerin, Co-processed Oil, Mixed Fatty Acid and other raw materials. We respond within 24 hours."/>
 <meta name="twitter:image" content="https://www.tradesoil.com/thumbnail.png"/>
-<link rel="canonical" href="https://www.tradesoil.com/contact.html"/>
+<link rel="canonical" href="https://www.tradesoil.com/contact"/>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
 <link rel="apple-touch-icon" href="/favicon.svg"/>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css"/>
-<link rel="stylesheet" href="style.css"/>
+<link rel="stylesheet" href="/site.css"/>
 <style>
-.custom-select { position: relative; width: 100%; }
-
-.cs-trigger {
-  width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px;
-  padding: 0 18px; height: 48px; border-radius: 10px; cursor: pointer;
-  background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
-  color: rgba(255,255,255,0.45); font-size: 14px; font-family: inherit;
-  text-align: left; transition: border-color 0.2s, background 0.2s;
-}
-.cs-trigger:hover { border-color: rgba(255,255,255,0.28); background: rgba(255,255,255,0.09); }
-.cs-trigger.has-value { color: #fff; }
-.cs-trigger[aria-expanded="true"] { border-color: rgba(255,255,255,0.35); background: rgba(255,255,255,0.09); }
-
-.cs-arrow { flex-shrink: 0; color: rgba(255,255,255,0.35); transition: transform 0.2s; }
-.cs-trigger[aria-expanded="true"] .cs-arrow { transform: rotate(180deg); }
-
-.cs-list {
-  position: absolute; top: calc(100% + 6px); left: 0; right: 0; z-index: 200;
-  background: #1a1a1a; border: 1px solid rgba(255,255,255,0.1); border-radius: 12px;
-  overflow: hidden; list-style: none; padding: 6px;
-  box-shadow: 0 24px 48px rgba(0,0,0,0.6), 0 4px 12px rgba(0,0,0,0.3);
-  opacity: 0; transform: translateY(-6px); pointer-events: none;
-  transition: opacity 0.18s ease, transform 0.18s ease;
-}
-.cs-list.open { opacity: 1; transform: translateY(0); pointer-events: all; }
-
-.cs-list li {
-  display: flex; align-items: center; gap: 10px;
-  padding: 10px 14px; border-radius: 8px; cursor: pointer;
-  font-size: 13px; color: rgba(255,255,255,0.6);
-  transition: background 0.12s, color 0.12s;
-}
-.cs-list li:hover { background: rgba(255,255,255,0.07); color: #fff; }
-.cs-list li.selected { background: rgba(255,255,255,0.1); color: #fff; }
-.cs-list li.selected .cs-code { background: rgba(255,255,255,0.2); color: #fff; }
-
-.cs-code {
-  display: inline-flex; align-items: center; justify-content: center;
-  min-width: 42px; padding: 2px 7px; border-radius: 5px;
-  background: rgba(255,255,255,0.08); color: rgba(255,255,255,0.5);
-  font-size: 10px; font-weight: 700; letter-spacing: 0.05em;
-  flex-shrink: 0;
-}
+.ct{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;padding-top:72px;padding-bottom:110px;align-items:start}
+.ct h1{font-size:clamp(40px,5vw,62px)}.ct .s{font-size:19.5px;color:var(--text);margin:20px 0 36px}
+.way{display:flex;gap:16px;align-items:center;padding:18px 0;border-top:1px solid var(--line)}.way i{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:23px;background:#DFF3EA;color:var(--green);flex:none}.way b{display:block;font-weight:600}.way span{color:var(--text)}a.way:hover b{text-decoration:underline;text-underline-offset:4px}
+form{position:relative;border:1px solid var(--line);border-radius:22px;padding:36px;box-shadow:0 18px 50px rgba(16,20,31,.09);display:grid;grid-template-columns:1fr 1fr;gap:20px 18px}.full{grid-column:1/-1}
+.f label{display:block;font-weight:600;font-size:16px;margin-bottom:7px}.f label span{font-weight:400;color:var(--quiet)}.f input,.f select,.f textarea{width:100%;border:1.5px solid #C3CAD6;border-radius:10px;padding:12px 14px;min-height:50px;background:#fff}.f textarea{height:140px;resize:vertical;display:block}.f ::placeholder{color:#717A8C}
+.f :focus{outline:0;border-color:var(--green);box-shadow:0 0 0 3px rgba(0,128,83,.18)}.f [aria-invalid=true]{border-color:#C0263B}.err{color:#B01E33;font-size:15px;font-weight:500;margin-top:6px}.err:empty{display:none}
+form .btn{width:100%}form .btn:disabled{opacity:.7;cursor:default}.thx{border:1px solid var(--line);border-radius:22px;padding:56px 40px;background:var(--wash)}.thx[hidden],form[hidden]{display:none}.thx i{font-size:44px;color:var(--green)}.thx h2{font-size:34px;margin:14px 0 10px}.thx p{color:var(--text);margin-bottom:26px}
+@media(max-width:899px){.ct{grid-template-columns:minmax(0,1fr);gap:36px;padding-top:44px;padding-bottom:68px}}@media(max-width:560px){form{padding:22px 18px;grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
-<nav>
-  <a class="logo" href="index.html">trade<span>soil</span></a>
-  <div class="nav-links">
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="products.html">Products</a>
-    <a href="services.html">Services</a>
-    <a href="contact.html" class="active">Contact</a>
-    <a href="https://www.expoleados.com/" target="_blank" class="el-nav">ExpoLead OS <i class="ti ti-external-link"></i></a>
-  </div>
-  <div class="nav-right">
-    <a href="contact.html" class="btn-nav active">Get in touch</a>
-    <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</nav>
-<div class="mobile-menu" id="mobile-menu">
-  <a href="index.html">Home</a>
-  <a href="about.html">About</a>
-  <a href="products.html">Products</a>
-  <a href="services.html">Services</a>
-  <a href="contact.html" class="active">Contact</a>
-  <a href="https://www.expoleados.com/" target="_blank" class="el-nav">ExpoLead OS <i class="ti ti-external-link"></i></a>
-  <a href="contact.html" class="mob-cta">Get in touch →</a>
+<nav aria-label="Main"><div class="wrap">
+  <a href="/"><img src="/tradesoil-logo-color.png" width="640" height="161" alt="Tradesoil, home"/></a>
+  <div class="links"><a href="/">Home</a><a href="/about">About</a><a href="/products">Products</a><a href="/services">Services</a><a href="/systems">Systems</a><a href="https://www.expoleados.com/" target="_blank" rel="noopener">ExpoLead OS</a></div>
+  <div class="acts"><a class="btn out" href="/contact">Get in touch</a><a class="btn go" href="#rfq-form">Submit an RFQ</a></div>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i class="ti ti-menu-2"></i></button>
 </div>
+<div class="menu" id="menu" hidden><a href="/">Home</a><a href="/about">About</a><a href="/products">Products</a><a href="/services">Services</a><a href="/systems">Systems</a><a href="https://www.expoleados.com/" target="_blank" rel="noopener">ExpoLead OS</a><a class="on" aria-current="page" href="/contact">Contact</a></div></nav>
 
-<div class="cta-wrap" style="padding-top:3rem">
-  <div class="cta-block" style="padding:4rem 3rem 3.5rem">
-    <div style="position:relative;z-index:1">
-      <div class="eyebrow" style="color:var(--gm);justify-content:center;display:flex">Get in touch</div>
-      <h2 style="margin-bottom:0.5rem">Tell us what you need.</h2>
-      <p style="margin-bottom:2.5rem">We'll come back to you within 24 hours with a plan.</p>
-      <form id="rfq-form" class="cfg">
-        <input type="text" name="name" placeholder="Your name" required/>
-        <input type="text" name="company" placeholder="Company" required/>
-        <input type="email" name="email" placeholder="Email address" class="full" required/>
-        <input type="hidden" name="product" id="product-val"/>
-        <div class="custom-select full" id="custom-select">
-          <button type="button" class="cs-trigger" id="cs-trigger" aria-haspopup="listbox" aria-expanded="false">
-            <span id="cs-label">What product are you interested in?</span>
-            <svg class="cs-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          <ul class="cs-list" role="listbox" id="cs-list">
-            <li role="option" data-val="FAME — Fatty Acid Methyl Ester">FAME — Fatty Acid Methyl Ester</li>
-            <li role="option" data-val="POME — Palm Oil Mill Effluent">POME — Palm Oil Mill Effluent</li>
-            <li role="option" data-val="UCO — Used Cooking Oil">UCO — Used Cooking Oil</li>
-            <li role="option" data-val="Co-processed Oil">Co-processed Oil</li>
-            <li role="option" data-val="Mixed Fatty Acid (MFA)">Mixed Fatty Acid (MFA)</li>
-            <li role="option" data-val="Crude Glycerin 80%">Crude Glycerin 80%</li>
-            <li role="option" data-val="Dimer Acid">Dimer Acid</li>
-            <li role="option" data-val="Soybean Oil Fatty Acid">Soybean Oil Fatty Acid</li>
-            <li role="option" data-val="Monomer Acid">Monomer Acid</li>
-            <li role="option" data-val="Other / not listed">Other / not listed</li>
-          </ul>
-        </div>
-        <input type="text" name="volume" placeholder="Estimated volume (e.g. 50 MT/month)"/>
-        <input type="text" name="destination" placeholder="Destination port / country"/>
-        <textarea name="message" class="full" placeholder="Any additional details, grade, spec, payment terms, timeline..."></textarea>
-        <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden">
-          <label>Leave this field empty<input type="text" name="contact_reference" tabindex="-1" autocomplete="off"/></label>
-        </div>
-        <div class="full" style="text-align:center">
-          <button type="submit" class="btn-cta" id="rfq-submit">Send enquiry &rarr;</button>
-        </div>
-        <div id="rfq-msg" class="full" style="text-align:center;display:none;margin-top:1rem;padding:14px 20px;border-radius:8px;font-size:14px"></div>
-      </form>
-      <p style="font-size:12px;color:rgba(255,255,255,0.35);margin-top:1.5rem;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap">
-        Or reach us directly:
-        <a href="mailto:info@tradesoil.com" style="color:rgba(255,255,255,0.6);text-decoration:none" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.6)'">E: info@tradesoil.com</a>
-        <span style="color:rgba(255,255,255,0.2)">|</span>
-        <span style="color:rgba(255,255,255,0.6)">M: +94 76 909 3070</span>
-        <span style="color:rgba(255,255,255,0.2)">|</span>
-        <a href="https://wa.me/94769093070" target="_blank" style="display:inline-flex;align-items:center;gap:5px;background:#25D366;color:#fff;padding:4px 12px;border-radius:20px;text-decoration:none;font-size:12px;font-weight:500" onmouseover="this.style.background='#1da851'" onmouseout="this.style.background='#25D366'">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          WhatsApp
-        </a>
-      </p>
-    </div>
+<main>
+<section><div class="wrap ct">
+  <div><h1>Tell us what you need.</h1><p class="s">We'll come back to you within 24 hours with a plan.</p>
+    <a class="way" href="https://wa.me/94769093070" target="_blank" rel="noopener"><i class="ti ti-brand-whatsapp"></i><div><b>WhatsApp</b><span>+94 76 909 3070</span></div></a>
+    <a class="way" href="mailto:info@tradesoil.com"><i class="ti ti-mail"></i><div><b>Email</b><span>info@tradesoil.com</span></div></a>
+    <a class="way" href="/systems#brief"><i class="ti ti-tools"></i><div><b>Need a business system?</b><span>Start a brief on our Systems page</span></div></a>
   </div>
-</div>
-
-<footer>
-  <div class="fg2">
-    <div class="footer-brand">
-      <a class="fb2" href="index.html">trade<span>soil</span></a>
-      <p>Whether you're looking for a new supplier, want to benchmark your current pricing, or need a strategic view on your supply chain, we're ready to help.</p>
-    </div>
-    <div class="fcol"><h5>Company</h5><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
-    <div class="fcol"><h5>Products</h5><a href="products.html">All products</a><a href="products.html">FAME</a><a href="products.html">POME</a><a href="products.html">Co-processed Oil</a><a href="products.html">Mixed Fatty Acid</a></div>
-    <div class="fcol"><h5>Services</h5><a href="services.html">Global sourcing</a><a href="services.html">Pricing intelligence</a><a href="services.html">Market entry</a><a href="services.html">RFQ management</a></div>
+  <div>
+  <form id="rfq-form" novalidate>
+    <div class="f"><label for="name">Your name</label><input id="name" name="name" type="text" maxlength="100" autocomplete="name"/><div class="err" id="e-name"></div></div>
+    <div class="f"><label for="company">Company</label><input id="company" name="company" type="text" maxlength="150" autocomplete="organization"/><div class="err" id="e-company"></div></div>
+    <div class="f full"><label for="email">Email</label><input id="email" name="email" type="email" maxlength="254" autocomplete="email"/><div class="err" id="e-email"></div></div>
+    <div class="f full"><label for="product">Product <span>(optional)</span></label><select id="product" name="product"><option value="">Choose a product</option><option data-k="fame">FAME, Fatty Acid Methyl Ester</option><option data-k="pome">POME, Palm Oil Mill Effluent</option><option data-k="uco">UCO, Used Cooking Oil</option><option data-k="copro">Co-processed Oil</option><option data-k="mfa">Mixed Fatty Acid (MFA)</option><option data-k="glycerin">Crude Glycerin 80%</option><option data-k="dimer">Dimer Acid</option><option data-k="soyfattyacid">Soybean Oil Fatty Acid</option><option data-k="monomer">Monomer Acid</option><option data-k="other">Other / not listed</option></select></div>
+    <div class="f"><label for="volume">Estimated volume <span>(optional)</span></label><input id="volume" name="volume" type="text" maxlength="100" placeholder="50 MT/month"/></div>
+    <div class="f"><label for="destination">Destination <span>(optional)</span></label><input id="destination" name="destination" type="text" maxlength="100" placeholder="Port or country"/></div>
+    <div class="f full"><label for="message">What do you need?</label><textarea id="message" name="message" maxlength="3000" placeholder="Grade, spec, payment terms, timeline"></textarea><div class="err" id="e-message"></div></div>
+    <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>Leave this field empty<input type="text" name="contact_reference" tabindex="-1" autocomplete="off"/></label></div>
+    <div class="full"><div class="err" id="e-send" role="alert" style="margin:0 0 12px"></div><button class="btn go" id="send">Send enquiry</button></div>
+  </form>
+  <div class="thx" id="thx" hidden><i class="ti ti-circle-check"></i><h2 tabindex="-1">Enquiry received</h2><p>We'll get back to you within 24 hours.</p><a class="btn out" href="/products">Back to products</a></div>
   </div>
-  <div class="fbot"><p>&copy; 2026 Tradesoil International &middot; Sri Lanka</p><p>info@tradesoil.com</p></div>
-</footer>
+</div></section>
+</main>
+<div class="end dark bare"><div class="wrap">
+  <footer><div class="cols">
+    <div><img src="/tradesoil-logo-white.png" width="640" height="161" alt="Tradesoil"/><p>Whether you are looking for a new supplier, want to benchmark your current pricing, or need a strategic view on your supply chain, we are ready to help.</p></div>
+    <div><h3>Company</h3><a href="/">Home</a><a href="/about">About</a><a href="/team">Team</a><a href="/#how">How we work</a><a href="/contact">Contact</a><a href="https://www.expoleados.com/" target="_blank" rel="noopener">ExpoLead OS</a></div>
+    <div><h3>Products</h3><a href="/products#fame">FAME</a><a href="/products#uco">UCO</a><a href="/products#pome">POME</a><a href="/products#glycerin">Crude Glycerin 80%</a><a href="/products#copro">Co-processed Oil</a><a href="/products#mfa">Mixed Fatty Acid</a><a href="/products#soyfattyacid">Soybean Oil Fatty Acid</a><a href="/products#dimer">Dimer Acid</a><a href="/products#monomer">Monomer Acid</a></div>
+    <div><h3>Services</h3><a href="/services">Global sourcing</a><a href="/services">Pricing intelligence</a><a href="/services">Market entry</a><a href="/services">Supply chain redesign</a><a href="/services">RFQ management</a><a href="/services">AI-powered insights</a></div>
+    <div><h3>Systems</h3><a href="/systems">Systems building</a><a href="/systems#stages">How it works</a><a href="/systems#brief">Start a brief</a></div>
+    <div><h3>Who we work with</h3><a href="/#who">Manufacturers</a><a href="/#who">Refineries</a><a href="/#who">Producers</a><a href="/#who">Trading desks</a></div>
+  </div>
+  <div class="places"><strong>Where we are</strong><span><i class="ti ti-map-pin"></i>Sri Lanka</span><span><i class="ti ti-map-pin"></i>Australia</span><a href="https://wa.me/94769093070" target="_blank" rel="noopener"><i class="ti ti-brand-whatsapp"></i>+94 76 909 3070</a><a href="mailto:info@tradesoil.com"><i class="ti ti-mail"></i>info@tradesoil.com</a></div>
+  <div class="legal"><span>© 2026 Tradesoil International, Sri Lanka and Australia</span></div></footer>
+</div></div>
+<script src="/site.js"></script>
 <script>
-function toggleMenu(){var h=document.getElementById('hamburger');var m=document.getElementById('mobile-menu');h.classList.toggle('open');m.classList.toggle('open')}
-
-// ── Custom product dropdown ───────────────────────────────────
 (function(){
-  var trigger = document.getElementById('cs-trigger');
-  var list    = document.getElementById('cs-list');
-  var label   = document.getElementById('cs-label');
-  var hidden  = document.getElementById('product-val');
-  var items   = list.querySelectorAll('li');
-
-  function open(){
-    trigger.setAttribute('aria-expanded','true');
-    list.classList.add('open');
-  }
-  function close(){
-    trigger.setAttribute('aria-expanded','false');
-    list.classList.remove('open');
-  }
-
-  trigger.addEventListener('click', function(e){
-    e.stopPropagation();
-    trigger.getAttribute('aria-expanded') === 'true' ? close() : open();
-  });
-
-  items.forEach(function(item){
-    item.addEventListener('click', function(){
-      var val = item.getAttribute('data-val');
-      hidden.value = val;
-      label.textContent = val;
-      trigger.classList.add('has-value');
-      items.forEach(function(i){ i.classList.remove('selected'); });
-      item.classList.add('selected');
-      close();
-    });
-  });
-
-  document.addEventListener('click', function(){ close(); });
-  list.addEventListener('click', function(e){ e.stopPropagation(); });
-})();
-
-// ── RFQ submission (hardened endpoint) ─────────────────────────────────────
-(function(){
-  var ENDPOINT = 'https://gsllwoyolnglbimjufjb.supabase.co/functions/v1';
-  var AK = 'sb_publishable_JzRTclMqjmhFoG-lEjJUBA_V191MEuI';
-
-  var form = document.getElementById('rfq-form');
-  var btn  = document.getElementById('rfq-submit');
-  var msg  = document.getElementById('rfq-msg');
-  var el   = form.elements;
-  var token = { ts: 0, sig: '' };
-  var sending = false;
-
-  function showMsg(text, ok) {
-    msg.textContent = text;
-    msg.style.display = 'block';
-    msg.style.background = ok ? 'rgba(29,158,117,0.15)' : 'rgba(220,60,60,0.15)';
-    msg.style.color = ok ? '#1D9E75' : '#e05555';
-    msg.style.border = '1px solid ' + (ok ? 'rgba(29,158,117,0.3)' : 'rgba(220,60,60,0.3)');
-  }
-
-  function loadToken() {
-    fetch(ENDPOINT + '/form-token', { method: 'POST', headers: { 'apikey': AK } })
-      .then(function(r){ return r.json(); })
-      .then(function(d){ token.ts = d.ts; token.sig = d.sig; })
-      .catch(function(){ /* submit will fail closed and show the fallback */ });
-  }
-  loadToken();
-
-  form.addEventListener('submit', async function(e) {
-    e.preventDefault();
-    if (sending) return;              // block duplicate clicks
-    sending = true;
-    btn.disabled = true;
-    btn.textContent = 'Sending…';
-
-    var payload = {
-      name:              el['name'].value.trim(),
-      company:           el['company'].value.trim(),
-      email:             el['email'].value.trim(),
-      product:           el['product'].value,
-      volume:            el['volume'].value.trim(),
-      destination:       el['destination'].value.trim(),
-      message:           el['message'].value.trim(),
-      contact_reference: el['contact_reference'] ? el['contact_reference'].value : '',
-      ts:                token.ts,
-      sig:               token.sig
-    };
-
-    try {
-      var res = await fetch(ENDPOINT + '/submit-rfq', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'apikey': AK },
-        body: JSON.stringify(payload)
-      });
-      if (res.ok) {
-        showMsg('Enquiry received. We\'ll get back to you within 24 hours.', true);
-        form.reset();
-      } else if (res.status === 429) {
-        showMsg('Too many attempts. Please try again in a little while.', false);
-      } else {
-        showMsg('Something went wrong. Please email us directly at info@tradesoil.com', false);
-      }
-    } catch (err) {
-      showMsg('Something went wrong. Please email us directly at info@tradesoil.com', false);
-    }
-
-    btn.disabled = false;
-    btn.textContent = 'Send enquiry →';
-    sending = false;
-    loadToken();                      // fresh token for the next submission
+  var f=document.getElementById('rfq-form'),b=document.getElementById('send'),E=f.elements,busy=false;
+  var pick=f.querySelector('option[data-k="'+(new URLSearchParams(location.search).get('product')||'').replace(/[^a-z]/g,'')+'"]');if(pick)pick.selected=true;
+  TS.prime(f);
+  function val(n){return E[n].value.trim()}
+  function bad(n,m){document.getElementById('e-'+n).textContent=m;E[n].setAttribute('aria-invalid',!!m);E[n].setAttribute('aria-describedby','e-'+n);return !!m}
+  f.addEventListener('submit',async function(e){
+    e.preventDefault();if(busy)return;
+    var wrong=[['name',val('name').length<2?'Enter your name.':''],['company',val('company').length<2?'Enter your company name.':''],['email',/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val('email'))?'':'Enter an email like name@company.com.'],['message',val('message').length<10?'Tell us a little more, one sentence is enough.':'']].filter(function(x){return bad(x[0],x[1])});
+    if(wrong[0]){E[wrong[0][0]].focus();return}
+    busy=true;b.disabled=true;b.textContent='Sending';document.getElementById('e-send').textContent='';
+    var d={};['name','company','email','product','volume','destination','message','contact_reference'].forEach(function(n){d[n]=val(n)});
+    var err=await TS.send(d);
+    busy=false;b.disabled=false;b.textContent='Send enquiry';
+    if(err){document.getElementById('e-send').textContent=err;return}
+    f.reset();f.hidden=true;var t=document.getElementById('thx');t.hidden=false;t.querySelector('h2').focus();
   });
 })();
 </script>
