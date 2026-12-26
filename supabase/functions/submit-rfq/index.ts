@@ -350,26 +350,31 @@ Deno.serve(async (req) => {
   }
 
   // 8. Hardened email
+  // Briefs from the Systems page arrive with this fixed product name.
+  const brief = d.product === "Systems building brief";
+  const title = brief ? "New system brief" : "New RFQ";
+  const page = brief ? "tradesoil.com/systems" : "tradesoil.com/contact";
+  const place = brief ? "Country" : "Destination";
   try {
     const subject = sanitizeSubject(
-      `${flagged ? "[Possible Spam] " : ""}New RFQ — ${d.name} (${d.company})`,
+      `${flagged ? "[Possible Spam] " : ""}${title}: ${d.name} (${d.company})`,
     );
     const row = (k: string, v: string) =>
-      `<tr><td style="padding:6px 10px;font-weight:600">${escapeHtml(k)}</td>` +
-      `<td style="padding:6px 10px">${escapeHtml(v || "—")}</td></tr>`;
+      `<tr><td style="padding:6px 10px;font-weight:600;vertical-align:top">${escapeHtml(k)}</td>` +
+      `<td style="padding:6px 10px">${escapeHtml(v || "-").replace(/\r?\n/g, "<br>")}</td></tr>`;
     const html =
-      `<h2 style="color:#1D9E75;font-family:sans-serif">New RFQ from tradesoil.com</h2>` +
+      `<h2 style="color:#1D9E75;font-family:sans-serif">${title} from tradesoil.com</h2>` +
       `<table cellpadding="0" style="font-family:sans-serif;font-size:14px;border-collapse:collapse">` +
       row("Name", d.name) + row("Company", d.company) + row("Email", d.email) +
-      row("Product", d.product) + row("Volume", d.volume) +
-      row("Destination", d.destination) + row("Message", d.message) +
+      (brief ? "" : row("Product", d.product) + row("Volume", d.volume)) +
+      row(place, d.destination) + row("Message", d.message) +
       `</table>` +
-      `<p style="color:#888;font-size:12px;margin-top:20px">Submitted via tradesoil.com/contact · ref ${cid}` +
+      `<p style="color:#888;font-size:12px;margin-top:20px">Submitted via ${page} · ref ${cid}` +
       `${flagged ? " · flagged: possible spam" : ""}</p>`;
-    const text = `New RFQ from tradesoil.com${flagged ? " [Possible Spam]" : ""}\n\n` +
+    const text = `${title} from tradesoil.com${flagged ? " [Possible Spam]" : ""}\n\n` +
       `Name: ${d.name}\nCompany: ${d.company}\nEmail: ${d.email}\n` +
-      `Product: ${d.product || "-"}\nVolume: ${d.volume || "-"}\n` +
-      `Destination: ${d.destination || "-"}\n\nMessage:\n${d.message}\n\nref ${cid}`;
+      (brief ? "" : `Product: ${d.product || "-"}\nVolume: ${d.volume || "-"}\n`) +
+      `${place}: ${d.destination || "-"}\n\nMessage:\n${d.message}\n\nref ${cid}`;
 
     const res = await fetch("https://api.resend.com/emails", {
       method: "POST",
