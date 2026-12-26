@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Systems Building | Tradesoil International</title>
+<meta name="description" content="Tradesoil builds business systems for companies in any industry. Tell us your idea, we shape the concept, build a working system with AI where it helps, and hand it over to you."/>
+<meta name="author" content="Tradesoil International"/>
+<meta name="robots" content="index, follow"/>
+<meta property="og:title" content="Systems Building | Tradesoil International"/>
+<meta property="og:description" content="Tradesoil builds business systems for companies in any industry. Tell us your idea, we shape the concept, build a working system with AI where it helps, and hand it over to you."/>
+<meta property="og:url" content="https://www.tradesoil.com/systems"/>
+<meta property="og:image" content="https://www.tradesoil.com/thumbnail.png"/>
+<meta property="og:type" content="website"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Systems Building | Tradesoil International"/>
+<meta name="twitter:description" content="Tradesoil builds business systems for companies in any industry. Tell us your idea, we shape the concept, build a working system with AI where it helps, and hand it over to you."/>
+<meta name="twitter:image" content="https://www.tradesoil.com/thumbnail.png"/>
+<link rel="canonical" href="https://www.tradesoil.com/systems"/>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="apple-touch-icon" href="/favicon.svg"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css"/>
+<link rel="stylesheet" href="/site.css"/>
+<style>
+:root{--hot:linear-gradient(95deg,var(--pink),var(--violet));--brand:linear-gradient(95deg,var(--green),var(--blue))}
+.hot{background:var(--hot);color:#fff}.plain{border:1.5px solid var(--line);background:#fff}
+/* idea box */
+.ask{background:#fff;color:var(--ink);border:1.5px solid var(--line);border-radius:16px;padding:16px;text-align:left;box-shadow:0 18px 50px rgba(16,20,31,.11)}
+.ask:focus-within{border-color:var(--violet)}
+.ask label{display:block;font-size:14px;font-weight:600;color:var(--quiet);margin:0 4px 4px}
+.ask textarea{display:block;width:100%;border:0;outline:0;resize:none;font-size:18px;line-height:1.45;padding:2px 4px;height:58px;background:none}
+.ask textarea::placeholder{color:#717A8C}
+.ask .foot{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:8px}
+.ask small{font-size:14px;color:var(--quiet);padding-left:4px}
+.starts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.starts button{font-size:14.5px;font-weight:500;padding:8px 14px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--ink)}
+.starts button:hover{border-color:var(--violet)}
+
+/* hero */
+.top{text-align:center;padding:76px 0 84px;background:radial-gradient(520px 420px at 4% 12%,#FFE3AD 0,transparent 72%),radial-gradient(620px 520px at 98% 18%,#F9C5E4 0,transparent 72%),#fff}
+.top h1{max-width:15ch;margin:0 auto}
+.top h1 em{font-style:normal;background:var(--hot);-webkit-background-clip:text;background-clip:text;color:transparent}
+.top p{max-width:56ch;margin:20px auto 32px;font-size:19px;color:var(--text)}
+.top .ask{max-width:720px;margin:0 auto}
+.top .starts{justify-content:center}
+
+/* stages */
+.stages{position:relative;background:var(--wash)}
+.stick{padding:84px 0}
+.stick h2{margin-bottom:36px;max-width:20ch}
+.sgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start}
+.sbtn{display:grid;grid-template-columns:44px 1fr;gap:16px;width:100%;text-align:left;padding:14px 0;border-top:1px solid var(--line)}
+.sbtn:first-child{border-top:0}
+.sbtn .ic{width:44px;height:44px;border-radius:11px;display:grid;place-items:center;font-size:23px;background:#fff;color:var(--c);transition:.3s}
+.sbtn[aria-expanded=true] .ic{background:var(--c);color:var(--ci,#fff)}
+.sbtn b{display:block;font-size:20px;line-height:44px;letter-spacing:-.01em}
+.sbtn .more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s}
+.sbtn .more>span{overflow:hidden;color:var(--text);font-size:16.5px}
+.sbtn[aria-expanded=true] .more{grid-template-rows:1fr}
+.sbtn .get{display:block;color:var(--ink);font-weight:600;margin-top:6px}
+.board{position:relative;height:440px;border-radius:18px;background:#fff;border:1px solid var(--line);overflow:hidden}
+.board .bcap{position:absolute;left:24px;right:24px;top:20px;font-weight:600;font-size:16px}
+.card{position:absolute;display:flex;align-items:center;gap:10px;height:54px;padding:0 14px;border-radius:10px;font-size:15px;font-weight:600;line-height:1.2;background:#FFF0CC;transition:left .7s cubic-bezier(.2,.9,.25,1),top .7s cubic-bezier(.2,.9,.25,1),width .7s,transform .7s,background .5s}
+.card i{font-size:19px;flex:none}
+.card .st{margin-left:auto;font-size:13.5px;color:var(--green);font-weight:600;white-space:nowrap}
+.board[data-s="1"] .card{background:#FBE1F1}
+.board[data-s="2"] .card{background:#EFE8FD}
+.board[data-s="3"] .card{background:#DFF3EA}
+.keys{position:absolute;right:4%;top:72px;width:36%;bottom:24px;border-radius:12px;background:var(--brand);color:#fff;padding:20px;opacity:0;transform:translateX(30px);transition:.5s .15s;visibility:hidden}
+.board[data-s="3"] .keys{opacity:1;transform:none;visibility:visible}
+.keys strong{display:block;font-size:19px;line-height:1.2;margin-bottom:14px}
+.keys span{display:flex;gap:8px;align-items:center;font-size:15px;padding:7px 0}
+@media(min-width:900px) and (min-height:700px) and (prefers-reduced-motion:no-preference){
+  .stages{height:300vh}
+  .stick{position:sticky;top:calc(var(--nav));height:calc(100vh - var(--nav));padding:0;display:flex;align-items:center}
+  .stick h2{margin-bottom:26px}
+}
+
+/* brief */
+.brief{padding:96px 0}
+.brief .intro{max-width:60ch;margin-bottom:40px}
+.brief .intro p{margin-top:14px;color:var(--text);font-size:18px}
+.bgrid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:start}
+.prog{display:flex;gap:6px;margin-bottom:28px}
+.prog i{flex:1;height:5px;border-radius:3px;background:var(--line);transition:.3s}
+.prog i.d{background:var(--violet)}
+fieldset{border:0;display:none;min-width:0}
+fieldset.on{display:block}
+legend{font-size:26px;font-weight:700;letter-spacing:-.02em;line-height:1.2;margin-bottom:20px}
+.f{margin-bottom:22px}
+.f>label,.f>.lab{display:block;font-weight:600;font-size:16px;margin-bottom:8px}
+.f .opt{font-weight:400;color:var(--quiet)}
+.f input,.f textarea{width:100%;border:1.5px solid #C3CAD6;border-radius:10px;padding:12px 14px;background:#fff;min-height:48px}
+.f textarea{height:120px;resize:vertical}
+.f input:focus,.f textarea:focus{outline:0;border-color:var(--violet);box-shadow:0 0 0 3px rgba(109,40,217,.16)}
+.f [aria-invalid=true]{border-color:#C0263B}
+.err{color:#B01E33;font-size:15px;font-weight:500;margin-top:6px}
+.err:empty{display:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{display:flex;align-items:center;gap:7px;border:1.5px solid #C3CAD6;border-radius:10px;padding:9px 14px;font-size:15.5px;font-weight:500;min-height:44px}
+.chips button:hover{border-color:var(--violet)}
+.chips button[aria-pressed=true]{background:#EFE8FD;border-color:var(--violet);color:#4C1D95}
+.ok{display:flex;gap:12px;align-items:flex-start;font-size:16px;margin-bottom:22px;color:var(--text)}
+.ok input{width:20px;height:20px;margin-top:3px;accent-color:var(--violet);flex:none}
+.move{display:flex;justify-content:space-between;gap:12px;margin-top:8px}
+.done{display:none}
+.done h3{font-size:30px;margin-bottom:12px}
+.done p{color:var(--text);margin-bottom:20px}
+.sent form{display:none}.sent .done{display:block}
+
+.sheet{position:sticky;top:calc(var(--nav) + 24px);border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 18px 50px rgba(16,20,31,.09)}
+.sheet header{background:var(--brand);color:#fff;padding:18px 22px;font-weight:700;font-size:19px}
+.sheet header small{display:block;font-weight:500;font-size:14.5px}
+.sheet .in{padding:6px 22px 20px}
+.sheet dl>div{padding:14px 0;border-bottom:1px solid var(--line)}
+.sheet dl>div:last-child{border:0}
+.sheet dt{font-size:14px;font-weight:600;color:var(--quiet);margin-bottom:3px}
+.sheet dd{font-size:16px;overflow-wrap:anywhere}
+.sheet dd.no{color:var(--quiet)}
+
+/* proof */
+.proof{padding:84px 0;background:var(--wash)}
+.proof h2{margin-bottom:32px}
+.pgrid{display:grid;grid-template-columns:7fr 5fr;gap:20px}
+.pc{border-radius:18px;padding:32px;color:#fff;min-height:230px;display:flex;flex-direction:column;justify-content:flex-end;background:var(--ink)}
+.pc+.pc{background:linear-gradient(150deg,#00704A,#0D4FB8)}
+.pc h3{font-size:26px;margin-bottom:8px}
+.pc p{color:#E3E7EF;max-width:44ch}
+.pc a{font-weight:600;margin-top:14px;display:inline-flex;gap:6px;align-items:center;text-decoration:underline;text-underline-offset:4px}
+.pc :focus-visible{outline-color:#fff}
+@media(max-width:899px){
+  .top{padding:48px 0 56px}
+  .sgrid,.bgrid,.pgrid{grid-template-columns:minmax(0,1fr);gap:32px}
+  .sheet{position:static}
+  .stick{padding:60px 0}.brief,.proof{padding:64px 0}
+}
+@media(max-width:560px){
+  .ask small,.card .st{display:none}
+  .ask .foot .btn{width:100%}
+  .two{grid-template-columns:1fr}
+  .card{font-size:14px;padding:0 10px;gap:8px}.keys{padding:14px;width:40%}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.dot{display:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap">
+  <a href="/"><img src="/tradesoil-logo-color.png" width="640" height="161" alt="Tradesoil, home"/></a>
+  <div class="links"><a href="/">Home</a><a href="/about">About</a><a href="/products">Products</a><a href="/services">Services</a><a class="on" aria-current="page" href="/systems">Systems</a><a href="https://www.expoleados.com/" target="_blank" rel="noopener">ExpoLead OS</a></div>
+  <div class="acts"><a class="btn out" href="/contact">Get in touch</a><a class="btn go" href="#brief">Start your brief</a></div>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i class="ti ti-menu-2"></i></button>
+</div>
+<div class="menu" id="menu" hidden><a href="/">Home</a><a href="/about">About</a><a href="/products">Products</a><a href="/services">Services</a><a class="on" aria-current="page" href="/systems">Systems</a><a href="https://www.expoleados.com/" target="_blank" rel="noopener">ExpoLead OS</a><a href="/contact">Contact</a></div></nav>
+
+<main>
+<section class="top"><div class="wrap">
+  <h1>We don't just source. We <em>build the systems</em> that run your business.</h1>
+  <p>Tell us how your business works and what slows it down. We shape the concept, build a working system with AI where it helps, and hand it over to you.</p>
+  <div class="slot"></div>
+</div></section>
+
+<section class="stages" id="stages"><div class="stick"><div class="wrap">
+  <h2>From scattered notes to a system you own</h2>
+  <div class="sgrid">
+    <div id="slist">
+      <button class="sbtn" style="--c:var(--amber);--ci:#10141F"><span class="ic"><i class="ti ti-search"></i></span><span><b>Understand</b><span class="more"><span>We sit with you and learn how the work really happens, including the parts that live in people's heads.<span class="get">You get a clear picture of what to fix first.</span></span></span></span></button>
+      <button class="sbtn" style="--c:var(--pink)"><span class="ic"><i class="ti ti-bulb"></i></span><span><b>Concept and document</b><span class="more"><span>We draw the flow and write the business document in plain language, before anything is built.<span class="get">You get a document to approve or change.</span></span></span></span></button>
+      <button class="sbtn" style="--c:var(--violet)"><span class="ic"><i class="ti ti-tools"></i></span><span><b>Build a feasible version</b><span class="more"><span>We build the useful part first, at a cost that makes sense. AI drafts and sorts, your team approves.<span class="get">You get a working system to try.</span></span></span></span></button>
+      <button class="sbtn" style="--c:var(--green)"><span class="ic"><i class="ti ti-key"></i></span><span><b>Hand it over</b><span class="more"><span>We train your team and pass everything across. Call us back when you want to add more.<span class="get">You get the system, and it is yours.</span></span></span></span></button>
+    </div>
+    <div class="board" id="board" data-s="0">
+      <div class="bcap" id="cap" aria-live="polite"></div>
+      <div class="keys"><strong>Handed to you</strong><span><i class="ti ti-code"></i>The code</span><span><i class="ti ti-database"></i>Your data</span><span><i class="ti ti-lock"></i>All logins</span><span><i class="ti ti-book"></i>A user guide</span></div>
+    </div>
+  </div>
+</div></div></section>
+
+<section class="brief" id="brief"><div class="wrap">
+  <div class="intro"><h2>Tell us your idea, watch the concept take shape</h2><p>Four short steps. Your draft concept fills in as you answer, and you can keep a copy.</p></div>
+  <div class="bgrid">
+    <div id="fwrap">
+      <form id="form" novalidate>
+        <div class="prog" id="prog" role="img"><i></i><i></i><i></i><i></i></div>
+        <fieldset class="on"><legend tabindex="-1">What do you have in mind?</legend>
+          <div class="f"><label for="idea">Your business idea, or the problem to solve</label><textarea id="idea" maxlength="1500" placeholder="We get enquiries on WhatsApp and lose track of who we quoted"></textarea><div class="err" id="e-idea"></div></div>
+          <div class="f"><div class="lab" id="lb1">What kind of business is it?</div><div class="chips" data-k="sector" role="group" aria-labelledby="lb1"></div></div>
+        </fieldset>
+        <fieldset><legend tabindex="-1">What should the system do?</legend>
+          <div class="f"><div class="lab" id="lb2">Pick everything that applies</div><div class="chips" data-k="needs" data-multi role="group" aria-labelledby="lb2"></div><div class="err" id="e-needs"></div></div>
+          <div class="f"><div class="lab" id="lb3">How do you handle it today?</div><div class="chips" data-k="today" data-multi role="group" aria-labelledby="lb3"></div></div>
+        </fieldset>
+        <fieldset><legend tabindex="-1">How big, and how soon?</legend>
+          <div class="f"><div class="lab" id="lb4">How many people would use it?</div><div class="chips" data-k="users" role="group" aria-labelledby="lb4"></div></div>
+          <div class="f"><div class="lab" id="lb5">When would you like to start?</div><div class="chips" data-k="when" role="group" aria-labelledby="lb5"></div></div>
+          <div class="f"><label for="budget">Budget you have in mind <span class="opt">(optional)</span></label><input id="budget" maxlength="100" placeholder="A rough figure and currency"/></div>
+        </fieldset>
+        <fieldset><legend tabindex="-1">Where do we send our reply?</legend>
+          <div class="two">
+            <div class="f"><label for="name">Your name</label><input id="name" autocomplete="name" maxlength="100"/><div class="err" id="e-name"></div></div>
+            <div class="f"><label for="company">Company</label><input id="company" autocomplete="organization" maxlength="150"/><div class="err" id="e-company"></div></div>
+            <div class="f"><label for="email">Email</label><input id="email" type="email" autocomplete="email" maxlength="254"/><div class="err" id="e-email"></div></div>
+            <div class="f"><label for="phone">Phone or WhatsApp <span class="opt">(optional)</span></label><input id="phone" type="tel" autocomplete="tel" maxlength="40"/></div>
+          </div>
+          <div class="f"><label for="country">Country <span class="opt">(optional)</span></label><input id="country" autocomplete="country-name" maxlength="80"/></div>
+          <label class="ok"><input type="checkbox" id="agree"/><span>Tradesoil can contact me about this idea.</span></label><div class="err" id="e-agree" style="margin:-14px 0 18px"></div>
+        </fieldset>
+        <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>Leave this field empty<input type="text" id="contact_reference" name="contact_reference" tabindex="-1" autocomplete="off"/></label></div>
+        <div class="err" id="e-send" role="alert" style="margin-bottom:14px"></div>
+        <div class="move"><button type="button" class="btn plain" id="back">Back</button><button class="btn hot" id="next">Continue</button></div>
+      </form>
+      <div class="done" id="done"><h3 tabindex="-1">Thank you, we have your brief</h3><p>We will read it and come back to you within 24 hours. Keep a copy for yourself if you like.</p><button class="btn hot" id="copy"><i class="ti ti-copy"></i><span>Copy the brief</span></button></div>
+    </div>
+    <aside class="sheet" aria-label="Your draft concept"><header>Draft concept<small id="s-for">For your business</small></header><div class="in"><dl id="sheet"></dl></div></aside>
+  </div>
+</div></section>
+
+<section class="proof"><div class="wrap"><h2>Systems we built for ourselves first</h2><div class="pgrid">
+  <div class="pc"><h3>ExpoLead OS</h3><p>Captures leads at trade shows and keeps the follow-up going after the event.</p><div><a href="https://www.expoleados.com/" target="_blank" rel="noopener">Visit ExpoLead OS <i class="ti ti-external-link"></i></a></div></div>
+  <div class="pc"><h3>Commodity platform</h3><p>Sourcing and price tracking for raw materials. We are building it now.</p></div>
+</div></div></section>
+</main>
+<div class="end dark"><div class="wrap">
+  <h2>Have a system in mind?</h2><p>Tell us what you need and we will come back within 24 hours.</p>
+  <div class="row"><a class="btn go" style="background:#fff;color:#04201A" href="#brief">Start your brief</a><a class="btn out" href="/contact">Get in touch</a></div>
+  <footer><div class="cols">
+    <div><img src="/tradesoil-logo-white.png" width="640" height="161" alt="Tradesoil"/><p>Whether you are looking for a new supplier, want to benchmark your current pricing, or need a strategic view on your supply chain, we are ready to help.</p></div>
+    <div><h3>Company</h3><a href="/">Home</a><a href="/about">About</a><a href="/#how">How we work</a><a href="/contact">Contact</a><a href="https://www.expoleados.com/" target="_blank" rel="noopener">ExpoLead OS</a></div>
+    <div><h3>Products</h3><a href="/products#fame">FAME</a><a href="/products#uco">UCO</a><a href="/products#pome">POME</a><a href="/products#glycerin">Crude Glycerin 80%</a><a href="/products#copro">Co-processed Oil</a><a href="/products#mfa">Mixed Fatty Acid</a><a href="/products#soyfattyacid">Soybean Oil Fatty Acid</a><a href="/products#dimer">Dimer Acid</a><a href="/products#monomer">Monomer Acid</a></div>
+    <div><h3>Services</h3><a href="/services">Global sourcing</a><a href="/services">Pricing intelligence</a><a href="/services">Market entry</a><a href="/services">Supply chain redesign</a><a href="/services">RFQ management</a><a href="/services">AI-powered insights</a></div>
+    <div><h3>Systems</h3><a href="/systems">Systems building</a><a href="/systems#stages">How it works</a><a href="/systems#brief">Start a brief</a></div>
+    <div><h3>Who we work with</h3><a href="/#who">Manufacturers</a><a href="/#who">Refineries</a><a href="/#who">Producers</a><a href="/#who">Trading desks</a></div>
+  </div>
+  <div class="places"><strong>Where we are</strong><span><i class="ti ti-map-pin"></i>Sri Lanka</span><span><i class="ti ti-map-pin"></i>Australia</span><a href="https://wa.me/94769093070" target="_blank" rel="noopener"><i class="ti ti-brand-whatsapp"></i>+94 76 909 3070</a><a href="mailto:info@tradesoil.com"><i class="ti ti-mail"></i>info@tradesoil.com</a></div>
+  <div class="legal"><span>© 2026 Tradesoil International, Sri Lanka and Australia</span></div></footer>
+</div></div>
+<script src="/site.js"></script>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+
+/* ask box */
+const starts=['Stop losing enquiries','Quote faster','Track orders and stock','Replace our spreadsheets','An AI assistant for my team'];
+const full={'Stop losing enquiries':'We lose track of enquiries and need every one saved and followed up.','Quote faster':'Our quotes take too long. We want to check prices and send quotes faster.','Track orders and stock':'We want to see all orders and stock in one place.','Replace our spreadsheets':'We run on spreadsheets and want one proper system instead.','An AI assistant for my team':'We want an AI assistant that answers from our own business information.'};
+const guess={'Stop losing enquiries':['Capture enquiries','Follow-ups'],'Quote faster':['Quotes and pricing'],'Track orders and stock':['Orders and stock'],'Replace our spreadsheets':['Reports'],'An AI assistant for my team':['AI assistant']};
+$$('.slot').forEach((s,i)=>{
+  const f=el('form','ask'),l=el('label','','What would you like to build or fix?'),t=el('textarea'),ft=el('div','foot'),b=el('button','btn hot','Shape my idea');
+  t.id='ask'+i;l.htmlFor=t.id;t.maxLength=1500;t.placeholder='We get enquiries on WhatsApp and lose track of who we quoted';
+  b.append(el('i','ti ti-arrow-right'));ft.append(el('small','','Free to ask, takes about two minutes'),b);f.append(l,t,ft);
+  t.oninput=()=>{setIdea(t.value)};
+  f.onsubmit=e=>{e.preventDefault();go(0);$('#brief').scrollIntoView();$('#idea').focus({preventScroll:true})};
+  const c=el('div','starts');starts.forEach(x=>{const q=el('button','',x);q.type='button';q.onclick=()=>{setIdea(full[x]);A.needs=[...guess[x]];chips();draw();t.focus()};c.append(q)});
+  s.append(f,c)});
+function setIdea(v){A.idea=v;$$('.ask textarea,#idea').forEach(t=>{if(t.value!==v)t.value=v});draw()}
+
+/* stages */
+const caps=['How the work happens today','The flow, agreed on paper','A working first version','Running, and in your hands'];
+const C=[['brand-whatsapp','Enquiry in a chat','Enquiry comes in','Saved'],['table','Price in a spreadsheet','Price is checked','Current'],['mail','Quote in an inbox','Quote is drafted','AI draft'],['file-text','Order on paper','Order is confirmed','Approved'],['clock','Follow-up from memory','Follow-up goes out','Sent']];
+const pos=[i=>[[5,17,-5],[49,23,4],[12,41,3],[50,55,-4],[8,72,-3]][i].concat(45),i=>[4+i*11.5,16+i*16,0,46],i=>[4,16+i*16,0,92],i=>[4,16+i*16,0,innerWidth<560?50:54]];
+const board=$('#board'),cards=C.map(([ic])=>{const c=el('div','card');c.append(el('i','ti ti-'+ic),el('span'),el('span','st'));board.append(c);return c}),btns=$$('.sbtn');let S=-1;
+function stage(n){if(n===S)return;S=n;board.dataset.s=n;$('#cap').textContent=caps[n];btns.forEach((b,i)=>b.setAttribute('aria-expanded',i===n));
+ cards.forEach((c,i)=>{const[l,t,r,w]=pos[n](i);c.style.cssText=`left:${l}%;top:${t}%;width:${w}%;transform:rotate(${r}deg)`;c.children[1].textContent=n?C[i][2]:C[i][1];c.children[2].textContent=n===2?C[i][3]:''})}
+const sec=$('#stages'),pinned=()=>getComputedStyle($('.stick')).position==='sticky';
+const span=()=>sec.offsetHeight-$('.stick').offsetHeight,start=()=>sec.offsetTop-72;
+addEventListener('scroll',()=>{if(pinned())stage(Math.max(0,Math.min(3,Math.floor((scrollY-start())/span()*4))))},{passive:true});
+btns.forEach((b,i)=>b.onclick=()=>pinned()?scrollTo({top:start()+span()*(i+.5)/4}):stage(i));
+addEventListener('resize',()=>{const s=S;S=-1;stage(s)});
+
+/* brief */
+const O={sector:['Trading','Manufacturing','Logistics','Retail','Services','Something else'],needs:['Capture enquiries','Quotes and pricing','Orders and stock','Follow-ups','Documents','Reports','Customer portal','AI assistant'],today:['Paper','Spreadsheets','WhatsApp and email','Other software','Nothing yet'],users:['1 to 5','6 to 20','21 to 100','More than 100'],when:['As soon as possible','Within 3 months','Just exploring']};
+const ai={'Capture enquiries':'reads incoming messages and fills in the details','Quotes and pricing':'drafts quotes for you to approve','Orders and stock':'flags orders that look late or short','Follow-ups':'writes the next follow-up message','Documents':'pulls key details out of documents','Reports':'sums up the week in plain words','Customer portal':'answers common customer questions','AI assistant':'answers your team from your own data'};
+const A={idea:'',sector:'',needs:[],today:[],users:'',when:''};let step=0;const V=id=>$('#'+id).value.trim();
+function chips(){$$('.chips').forEach(g=>{const k=g.dataset.k,m='multi'in g.dataset;if(!g.children.length)O[k].forEach(o=>{const b=el('button','',o);b.type='button';b.onclick=()=>{if(m)A[k]=A[k].includes(o)?A[k].filter(x=>x!==o):[...A[k],o];else A[k]=A[k]===o?'':o;$('#e-'+k)&&($('#e-'+k).textContent='');chips();draw()};g.append(b)});
+ [...g.children].forEach(b=>b.setAttribute('aria-pressed',m?A[k].includes(b.textContent):A[k]===b.textContent))})}
+function rows(){const n=O.needs.filter(x=>A.needs.includes(x));return[
+ ['The idea',A.idea.trim(),'Your words will appear here'],
+ ['What the system does',n.join(', '),'Pick these in step 2'],
+ ['Replaces',A.today.filter(x=>x!=='Nothing yet').join(', '),A.today.includes('Nothing yet')?'Nothing, this is a fresh start':'How you work today'],
+ ['Where AI could help',n.slice(0,3).map(x=>'It '+ai[x]+'.').join(' '),'Suggestions based on your picks'],
+ ['Suggested first version',n.length?n.slice(0,2).join(' and ')+(n.length>2?', then the rest':''):'','The smallest useful start'],
+ ['Size and timing',[A.users&&A.users+' people',A.when,V('budget')&&'Budget: '+V('budget')].filter(Boolean).join(', '),'Step 3']]}
+function draw(){const d=$('#sheet');d.replaceChildren();rows().forEach(([a,b,c])=>{const r=el('div');r.append(el('dt','',a),el('dd',b?'':'no',b||c));d.append(r)});$('#s-for').textContent='For '+(V('company')||(A.sector&&A.sector!=='Something else'?'a '+A.sector.toLowerCase()+' business':'your business'))}
+function go(n){step=n;$('#fwrap').classList.remove('sent');$$('fieldset').forEach((f,i)=>f.classList.toggle('on',i===n));$$('#prog i').forEach((p,i)=>p.classList.toggle('d',i<=n));$('#prog').setAttribute('aria-label','Step '+(n+1)+' of 4');$('#back').style.visibility=n?'':'hidden';$('#next').textContent=n===3?'Send my brief':'Continue'}
+function bad(id,m){$('#e-'+id).textContent=m;const i=$('#'+id);if(i){i.setAttribute('aria-invalid',!!m);i.setAttribute('aria-describedby','e-'+id)}return!!m}
+function check(){let r=[];
+ if(step===0)r=[['idea',V('idea').length<10?'Tell us a little more, one sentence is enough.':'']];
+ if(step===1)r=[['needs',A.needs.length?'':'Pick at least one thing the system should do.']];
+ if(step===3)r=[['name',V('name').length<2?'Enter your name.':''],['company',V('company').length<2?'Enter your company name.':''],['email',/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(V('email'))?'':'Enter an email like name@company.com.'],['agree',$('#agree').checked?'':'Tick this so we can reply to you.']];
+ const f=r.filter(([i,m])=>bad(i,m));if(f[0]&&$('#'+f[0][0]))$('#'+f[0][0]).focus();return!f.length}
+$('#form').onsubmit=e=>{e.preventDefault();if(!check())return;if(step<3){go(step+1);$$('legend')[step].focus({preventScroll:true})}else{send();return}$('#fwrap').scrollIntoView({block:'start'})};
+let busy=false;
+async function send(){if(busy)return;busy=true;const b=$('#next');b.disabled=true;b.textContent='Sending';$('#e-send').textContent='';
+ const err=await TS.send({name:V('name'),company:V('company'),email:V('email'),product:'Systems building brief',volume:'',destination:V('country'),message:summary().slice(0,3000),contact_reference:$('#contact_reference').value});
+ busy=false;b.disabled=false;b.textContent='Send my brief';if(err){$('#e-send').textContent=err;return}
+ $('#fwrap').classList.add('sent');$('#done h3').focus({preventScroll:true});$('#fwrap').scrollIntoView({block:'start'})}
+const summary=()=>rows().filter(r=>r[1]).map(r=>r[0]+': '+r[1]).concat(A.sector?['Business type: '+A.sector]:[],V('phone')?['Phone: '+V('phone')]:[]).join('\n');
+TS.prime($('#form'));$('.ask')&&TS.prime($('.ask'));
+$('#back').onclick=()=>go(step-1);
+$('#idea').oninput=e=>setIdea(e.target.value);['budget','company'].forEach(i=>$('#'+i).addEventListener('input',draw));
+$('#copy').onclick=async()=>{const t=summary();let m='Copied';try{await navigator.clipboard.writeText(t)}catch{m='Copy was blocked by the browser'}$('#copy span').textContent=m};
+
+stage(0);chips();draw();go(0);
+</script>
+</body>
+</html>
