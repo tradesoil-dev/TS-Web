@@ -34,6 +34,36 @@ Not a trading house: a consultancy that sources, negotiates and follows through 
 - End-to-end RFQ management: Send us your requirement. We handle supplier outreach, quote collection, comparison, and negotiation. Full turnaround within 24 hours.
 - AI commodity intelligence: Monthly briefings on your material, price trends, supply risk signals, demand outlook, and our sourcing recommendation.
 
+## Common questions
+
+### What is the minimum order?
+
+Usually one container. Each supplier sets their own minimum, so it can be higher for some products. We confirm it with your quote.
+
+### What payment terms do you work with?
+
+Mostly letter of credit (LC). Bank transfer (TT) is also possible, usually 50% in advance and 50% later. Final terms are agreed for each order.
+
+### How long does delivery take?
+
+It depends on the product, the loading port and your destination port. Tell us your port when you enquire, and we will give you an estimate with the quote.
+
+### Are your products ISCC certified?
+
+ISCC applies to our biofuel feedstocks, such as used cooking oil. Where it is available, the certificate comes from the supplier, and we confirm it before you order. Oleochemicals such as dimer acid and monomer acid do not usually need it. Tradesoil does not hold its own ISCC certificate.
+
+### Can I get a sample?
+
+For some products, yes. Where a sample is not possible, we work from the product specification, so you can check it against your requirements before ordering.
+
+### How does a first order work?
+
+You send your requirement, and we share pricing and the specification, plus a sample if one is available. Once you approve, you can start with a trial order or go straight to commercial volume.
+
+### Is Tradesoil a trader or a manufacturer?
+
+Neither. We are a sourcing and consulting partner. We connect buyers with suppliers in Asia, and handle the pricing, negotiation and follow-through to delivery.
+
 ## Contact
 
 - Email: info@tradesoil.com
