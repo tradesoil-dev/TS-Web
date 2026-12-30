@@ -28,6 +28,14 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css"/>
 <link rel="stylesheet" href="/site.css"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.tradesoil.com/#organization","name":"Tradesoil International","alternateName":"Tradesoil","url":"https://www.tradesoil.com/","logo":"https://www.tradesoil.com/tradesoil-logo-color.png","description":"Tradesoil International is a lean global trade consulting and sourcing company headquartered in Sri Lanka. It connects buyers and suppliers of oleochemicals, biodiesel feedstocks and specialty raw materials across Asia, Europe and the Middle East.","sameAs":["https://www.linkedin.com/company/tradesoilinternational"],"email":"info@tradesoil.com","telephone":"+94769093070","address":{"@type":"PostalAddress","addressCountry":"LK"},"founder":[{"@id":"https://www.tradesoil.com/team#gladwin-gerald"},{"@id":"https://www.tradesoil.com/team#eugene-delain"}],"areaServed":["Asia","Europe","Middle East"],"knowsAbout":["Oleochemicals","Biodiesel feedstocks","Raw material sourcing","FAME, Fatty Acid Methyl Ester","UCO, Used Cooking Oil","POME, Palm Oil Mill Effluent","Crude Glycerin 80%","Dimer Acid","Market entry strategy","Business systems building"],"contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"info@tradesoil.com","telephone":"+94769093070","url":"https://www.tradesoil.com/contact"}},{"@type":"WebSite","@id":"https://www.tradesoil.com/#website","url":"https://www.tradesoil.com/","name":"Tradesoil International","publisher":{"@id":"https://www.tradesoil.com/#organization"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://www.tradesoil.com/#webpage","url":"https://www.tradesoil.com/","name":"Tradesoil International | Raw Material Sourcing and Trade Consulting","description":"Tradesoil International is a global raw material sourcing and trade consulting company. We supply oleochemicals, biodiesel feedstocks, FAME, POME, UCO, crude glycerin, dimer acid and more, sourced from verified Asia suppliers.","isPartOf":{"@id":"https://www.tradesoil.com/#website"},"about":{"@id":"https://www.tradesoil.com/#organization"},"inLanguage":"en"}]}</script>
+<style>
+.path{display:grid;grid-template-columns:1fr 1.15fr;gap:40px 80px;align-items:start}#how .path h2{position:sticky;top:calc(var(--nav) + 48px);max-width:14ch;margin:0;text-align:left}
+.path ol{--p:1;position:relative;list-style:none;margin:0;padding:0}.path li{position:relative;padding:0 0 52px 54px}.path li:last-child{padding-bottom:0}
+.path li::before{content:"";position:absolute;z-index:1;left:0;top:3px;width:28px;height:28px;border-radius:50%;background:radial-gradient(circle,var(--green) 0 5px,#fff 6px);border:2px solid var(--green);transition:border-color .3s,background .3s}
+.path li:not(:last-child)::after{content:"";position:absolute;left:13px;top:31px;bottom:-3px;width:2px;background:linear-gradient(var(--green),var(--green)) no-repeat 0 0/100% calc(var(--f,1)*100%) #C3CAD6}
+.path li.off::before{border-color:#98A2B3;background:#fff}.path h3{font-size:24px;line-height:1.35}.path p{color:var(--text);font-size:18px;margin-top:8px;max-width:46ch}
+@media(max-width:899px){.path{grid-template-columns:minmax(0,1fr)}#how .path h2{position:static}.path li{padding:0 0 36px 46px}}
+</style>
 </head>
 <body>
 <nav aria-label="Main"><div class="wrap">
@@ -112,11 +120,11 @@
   <a href="/services" style="background:#6D28D9"><i class="ti ti-plant-2"></i><div><h3>Producers</h3><p>Reach buyers in new markets</p></div><i class="ti ti-arrow-right go-r"></i></a>
 </div></div></section>
 
-<section class="how" id="how"><div class="wrap"><h2>From brief to delivery, without the noise.</h2><ol class="steps">
-  <li style="--k:#B36B00"><i class="ti ti-clipboard-text"></i><h3>Understand your requirement</h3><p>Product specs, quality requirements, target price, and timeline. We start focused.</p></li>
-  <li style="--k:#008053"><i class="ti ti-search"></i><h3>Source and qualify</h3><p>AI-assisted supplier search and vetting across our Asia network, shortlisted and priced.</p></li>
-  <li style="--k:#1160DC"><i class="ti ti-scale"></i><h3>Negotiate and structure</h3><p>We negotiate on your behalf with live market data, structuring terms to protect your position.</p></li>
-  <li style="--k:#6D28D9"><i class="ti ti-ship"></i><h3>Execute and monitor</h3><p>Documentation, logistics coordination, and delivery follow-through until goods are received.</p></li>
+<section class="how" id="how"><div class="wrap path"><h2>From brief to delivery, without the noise.</h2><ol id="path">
+  <li><h3>Understand your requirement</h3><p>Product specs, quality requirements, target price, and timeline. We start focused.</p></li>
+  <li><h3>Source and qualify</h3><p>AI-assisted supplier search and vetting across our Asia network, shortlisted and priced.</p></li>
+  <li><h3>Negotiate and structure</h3><p>We negotiate on your behalf with live market data, structuring terms to protect your position.</p></li>
+  <li><h3>Execute and monitor</h3><p>Documentation, logistics coordination, and delivery follow-through until goods are received.</p></li>
 </ol></div></section>
 
 <section class="sys dark"><div class="wrap">
@@ -173,6 +181,14 @@ $('play').onclick=()=>{on=!on;label();if(on)show(cur)};
 new IntersectionObserver(e=>{const v=e[0].isIntersecting;if(v&&!seen)t0=performance.now();seen=v}).observe($('prices'));
 function tick(n){if(seen){const ms=n-t0;frame(cur,Math.max(0,ms));if(on&&ms>LEN)show((cur+1)%P.length)}if(!calm)requestAnimationFrame(tick)}
 label();show(0);if(!calm)requestAnimationFrame(tick);else $('play').hidden=true;
+
+(function(){
+var li=[].slice.call(document.querySelectorAll('#path li')),wait=false;
+if(!li.length||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+function draw(){wait=false;var y=innerHeight*.62,end=innerHeight+scrollY>=document.documentElement.scrollHeight-4;
+li.forEach(function(el){var r=el.getBoundingClientRect(),f=end?1:Math.max(0,Math.min(1,(y-r.top-31)/(r.height-28)));el.style.setProperty('--f',f);el.classList.toggle('off',!end&&r.top+3>y)})}
+function go(){if(!wait){wait=true;requestAnimationFrame(draw)}}
+addEventListener('scroll',go,{passive:true});addEventListener('resize',go);draw()})();
 </script>
 </body>
 </html>
