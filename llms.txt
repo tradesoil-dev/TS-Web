@@ -16,7 +16,7 @@ Not a trading house: a consultancy that sources, negotiates and follows through 
 ## Products
 
 - [FAME](https://www.tradesoil.com/products#fame): Fatty Acid Methyl Ester. Origins: Indonesia, Malaysia.
-- [UCO](https://www.tradesoil.com/products#uco): Used Cooking Oil. Origins: China, India, Malaysia.
+- [UCO](https://www.tradesoil.com/products#uco): Used Cooking Oil. Origins: China, Malaysia, Indonesia, Vietnam.
 - [POME](https://www.tradesoil.com/products#pome): Palm Oil Mill Effluent. Origins: Malaysia, Indonesia.
 - [Crude Glycerin 80%](https://www.tradesoil.com/products#glycerin): Biodiesel process byproduct, 80% purity. Origins: Malaysia, Indonesia.
 - [Co-processed Oil](https://www.tradesoil.com/products#copro): UCO-based co-processing feedstock. Origins: South Korea.
