@@ -21,7 +21,7 @@ Not a trading house: a consultancy that sources, negotiates and follows through 
 - [Crude Glycerin 80%](https://www.tradesoil.com/products#glycerin): Biodiesel process byproduct, 80% purity. Origins: Malaysia, Indonesia.
 - [Co-processed Oil](https://www.tradesoil.com/products#copro): UCO-based co-processing feedstock. Origins: South Korea.
 - [Mixed Fatty Acid (MFA)](https://www.tradesoil.com/products#mfa): PFAD alternative feedstock. Origins: South Korea.
-- [Soybean Oil Fatty Acid](https://www.tradesoil.com/products#soyfattyacid): SOFA, Oleochemical grade. Origins: China.
+- [Soybean Oil Fatty Acid (SOFA)](https://www.tradesoil.com/products#soyfattyacid): Oleochemical grade. Origins: China.
 - [Dimer Acid](https://www.tradesoil.com/products#dimer): Dimerised Fatty Acid. Origins: China.
 - [Monomer Acid](https://www.tradesoil.com/products#monomer): Monocarboxylic Fatty Acid. Origins: China.
 
