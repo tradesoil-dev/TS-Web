@@ -15,6 +15,10 @@ of the public website.
 - **`form-token`** — issues the short-lived HMAC-signed timestamp the form
   loads on page open (used by the timing check in `submit-rfq`).
 
+- **`spec-sheet`**: returns a product specification sheet in exchange for a
+  company email and phone number. Refuses personal mailboxes and dead domains,
+  stores the contact and emails the owner. `sheets.ts` is generated.
+
 ## Deploy
 
 From the repo root, logged in via `npx supabase login`:
@@ -22,6 +26,7 @@ From the repo root, logged in via `npx supabase login`:
 ```bash
 npx supabase functions deploy form-token --project-ref gsllwoyolnglbimjufjb --no-verify-jwt
 npx supabase functions deploy submit-rfq --project-ref gsllwoyolnglbimjufjb --no-verify-jwt
+npx supabase functions deploy spec-sheet --project-ref gsllwoyolnglbimjufjb --no-verify-jwt
 ```
 
 `--no-verify-jwt` is intentional: these are public form endpoints that do
